@@ -1,0 +1,50 @@
+{
+  "slug": "vaultrail",
+  "name": "VaultRail",
+  "tagline": "Inspect every state transition.",
+  "summary": "An isolated local ERC-4626 contract laboratory with actual mined receipts, access controls, timelock operations and inspectable transaction evidence.",
+  "stack": "Solidity \u00b7 OpenZeppelin \u00b7 Foundry \u00b7 React \u00b7 Node.js",
+  "localUrl": "http://127.0.0.1:8799",
+  "postgres": false,
+  "python": true,
+  "pythonApp": false,
+  "start": [
+    "scripts/stack.py"
+  ],
+  "screens": [
+    [
+      "docs/images/overview.png",
+      "Local positions"
+    ],
+    [
+      "docs/images/paused-exit.png",
+      "Exit during pause"
+    ],
+    [
+      "docs/images/timelock.png",
+      "Timelock"
+    ],
+    [
+      "docs/images/receipts.png",
+      "Mined receipts"
+    ],
+    [
+      "docs/images/mobile.png",
+      "Mobile"
+    ]
+  ],
+  "video": "docs/walkthrough.webm",
+  "guide": "docs/USER_GUIDE.md",
+  "verification": "docs/VERIFICATION.md",
+  "checks": "22 unit/fuzz tests, three stateful invariant predicates in a shared campaign, and 17 browser/HTTP scenarios",
+  "flow": [
+    "Start the private local Anvil chain and inspect the seeded synthetic positions.",
+    "Deposit mock assets or redeem shares and inspect the actual mined receipt.",
+    "Pause entry while preserving exits, then inspect the real timelock delay.",
+    "Download the local chain evidence; restart for a fresh independent chain."
+  ],
+  "boundary": "Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.",
+  "state": "The chain is intentionally ephemeral. Download JSON evidence before stopping if you want to retain the observations. Never supply a real wallet seed or public-chain endpoint.",
+  "access": "The laboratory controls only its isolated mock-token chain. It must remain on loopback.",
+  "version": "1.0.0"
+}

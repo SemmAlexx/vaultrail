@@ -1,5 +1,9 @@
 # VaultRail
 
+**Local product release 1.0** · [Watch the real product](https://semmalexx.github.io/vaultrail/) · [Download release](https://github.com/SemmAlexx/vaultrail/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+
+The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
+
 ### ERC-4626 contract evidence laboratory
 
 An original Solidity, Node.js and React reference for inspecting a token vault on

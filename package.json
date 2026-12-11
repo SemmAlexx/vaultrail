@@ -1,13 +1,15 @@
 {
   "name": "vaultrail-laboratory",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
     "build": "tsc --noEmit && vite build",
     "test:e2e": "playwright test",
-    "start": "node server/index.mjs"
+    "start": "node server/index.mjs",
+    "product": "node scripts/product.mjs",
+    "showcase": "node scripts/build-showcase.mjs"
   },
   "dependencies": {
     "react": "19.3.1",
