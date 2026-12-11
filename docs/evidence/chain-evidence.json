@@ -1,0 +1,236 @@
+{
+  "chain": {
+    "id": 31337,
+    "name": "Isolated Anvil",
+    "block": "28",
+    "timestamp": 1796971301,
+    "genesis": "0x87fac73c9e10c28d87e688cc794f46201bca669ed75541e007c23856177179ad"
+  },
+  "deployment": {
+    "asset": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "vault": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+    "timelock": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512"
+  },
+  "actors": {
+    "governor": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "guardian": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+    "alice": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+    "bob": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "outsider": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65"
+  },
+  "totals": {
+    "assets": "225",
+    "shares": "200",
+    "cap": "2000",
+    "paused": false
+  },
+  "people": [
+    {
+      "name": "alice",
+      "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "cash": "9850",
+      "shares": "125",
+      "maxDeposit": "1775",
+      "approved": true
+    },
+    {
+      "name": "bob",
+      "address": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+      "cash": "9925",
+      "shares": "75",
+      "maxDeposit": "1775",
+      "approved": true
+    },
+    {
+      "name": "outsider",
+      "address": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+      "cash": "10000",
+      "shares": "0",
+      "maxDeposit": "0",
+      "approved": false
+    }
+  ],
+  "proposals": [
+    {
+      "id": "0x5a6af63527835b511c2851391ee50a42a73242319f14fcc462f579536c0a4ce9",
+      "data": "0x8665120300000000000000000000000000000000000000000000000000000000b2d05e00",
+      "salt": "0x6aeec718f091566ba1857eb2ef0633dc6b175a5092a0ab6179cdca9cfd3bd606",
+      "label": "Set deposit cap to 3000 MUSD",
+      "createdBlock": "25",
+      "status": 0
+    },
+    {
+      "id": "0x4b38a96acaafae8971115c40cd16ea134ff4fa2063e94dc3d6acff796042e0b1",
+      "data": "0x866512030000000000000000000000000000000000000000000000000000000077359400",
+      "salt": "0xebf5dbbe69847c51fef8691e34266d2d89df6a5edbf69cdb2d81eb4f9e1e33bc",
+      "label": "Set deposit cap to 2000 MUSD",
+      "createdBlock": "22",
+      "status": 3
+    },
+    {
+      "id": "0x082cca05412b481e327cc4e8edbc1bae505c17f539e3775b2f3850e897371c16",
+      "data": "0x9ca0ac38",
+      "salt": "0x38d2610e551db801de7547932f19f738d0b80879dcf2fcd905242fc8025ca20f",
+      "label": "Resume deposits",
+      "createdBlock": "18",
+      "status": 3
+    }
+  ],
+  "receipts": [
+    {
+      "hash": "0xa6f0ca6d5163983caf0627b1b5e63381f2ced013e49a787010602ad156315f99",
+      "block": "28",
+      "gas": "34489",
+      "label": "Direct mock-token donation · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0xfe143125859374fb66f6d319b43a35502b760db28422143db860e3ca245eaa77",
+      "block": "26",
+      "gas": "25955",
+      "label": "cancel · Set deposit cap to 3000 MUSD",
+      "status": "success"
+    },
+    {
+      "hash": "0x49229a02d5cdf8a0142181123ccd8f359d81bbf2537ce7e7f97abf76e1dd58f0",
+      "block": "25",
+      "gas": "56638",
+      "label": "Schedule cap 3000 MUSD",
+      "status": "success"
+    },
+    {
+      "hash": "0x82a8d49874caf49f3158fea713fcdb2d51ccadccd2acb514d3363aaba6bfba5b",
+      "block": "24",
+      "gas": "49817",
+      "label": "execute · Set deposit cap to 2000 MUSD",
+      "status": "success"
+    },
+    {
+      "hash": "0x332bc37ed1ee1f963ab7cbed4e3268c0109a495db24f1e821d50ac5e4faa6d43",
+      "block": "22",
+      "gas": "56638",
+      "label": "Schedule cap 2000 MUSD",
+      "status": "success"
+    },
+    {
+      "hash": "0xb23a425026a2cb00bfd6b0394f0e293c2a67f45940fdab1b8b2f733b308be9ca",
+      "block": "21",
+      "gas": "72416",
+      "label": "deposit · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x366d0b2308c4ce99bfacc5f7065fda8de53d95e8387994c72f40a9b7afa0069f",
+      "block": "20",
+      "gas": "44437",
+      "label": "execute · Resume deposits",
+      "status": "success"
+    },
+    {
+      "hash": "0xf15715ea3b03d35c12936b952dae723670a634df14ff6d4147234f99cffb94ac",
+      "block": "18",
+      "gas": "56200",
+      "label": "Schedule deposit resume",
+      "status": "success"
+    },
+    {
+      "hash": "0x6f7d6d3ffdc7f6001fbf2d801687a71049bdbf98f28a89a2983b73607819aa16",
+      "block": "17",
+      "gas": "60573",
+      "label": "withdraw · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x4dc954dd7fef105a348bdf77f6d6fe3b55c8826d2de27b10e67f9e8e0f6b085c",
+      "block": "16",
+      "gas": "47072",
+      "label": "Guardian paused deposits",
+      "status": "success"
+    },
+    {
+      "hash": "0x80c0ba0b88bbb05de86292eb01bd256196710371c4f4e81c7c094ac539b9c712",
+      "block": "15",
+      "gas": "60561",
+      "label": "withdraw · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x627adf57a5ea9a881c9b2e66d7f68eedc05c715925902f890ffebd5617b3e597",
+      "block": "14",
+      "gas": "72404",
+      "label": "deposit · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x8bf14b1f00c70fa2c035e63925e90e44a17e01be2d9b369cdc9a18d43e65fe66",
+      "block": "13",
+      "gas": "60573",
+      "label": "withdraw · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x92ae5ff879f0a45236fcf3f02b3b36a4b54d6bbc13f0bf4fcd00a2f925ff882c",
+      "block": "12",
+      "gas": "72416",
+      "label": "deposit · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0xe18788226ce851dd772bc9358c692e1ff5592edc9b31d74e6bf4e0690d195118",
+      "block": "11",
+      "gas": "89528",
+      "label": "Seed deposit · Bob",
+      "status": "success"
+    },
+    {
+      "hash": "0x748a8e48316a3faaacbfa02100d93f1bfcf377077f778f39b2a86c83456317f7",
+      "block": "10",
+      "gas": "123716",
+      "label": "Seed deposit · Alice",
+      "status": "success"
+    },
+    {
+      "hash": "0xed35ac516edcc5e553bcfdab2dd46d033071aa461980bf8be63536f9bae53441",
+      "block": "9",
+      "gas": "46342",
+      "label": "Approve mock asset · outsider",
+      "status": "success"
+    },
+    {
+      "hash": "0xd5910e80f68ba50f07b660953d029077e9796a4955f10d7106f034918735c67d",
+      "block": "8",
+      "gas": "51291",
+      "label": "Mint synthetic MUSD to outsider",
+      "status": "success"
+    },
+    {
+      "hash": "0x409619fe2eb0add47b264406f003fc07fa624dbc4a16ff09ec37023523002937",
+      "block": "7",
+      "gas": "46342",
+      "label": "Approve mock asset · bob",
+      "status": "success"
+    },
+    {
+      "hash": "0x85238d2a3cc25101fe8568936b1d44b6048bf4f05d3fbe348d2e97080b91b930",
+      "block": "6",
+      "gas": "51291",
+      "label": "Mint synthetic MUSD to bob",
+      "status": "success"
+    },
+    {
+      "hash": "0x5054bb3cfc26331f19c5507baa1ff807db4b001f0d60c41a5a98ee439b54879a",
+      "block": "5",
+      "gas": "46342",
+      "label": "Approve mock asset · alice",
+      "status": "success"
+    },
+    {
+      "hash": "0x2568533f820d2ec2509c21248e678185d7d7a21b4f4690049da7e9e555d59e82",
+      "block": "4",
+      "gas": "68379",
+      "label": "Mint synthetic MUSD to alice",
+      "status": "success"
+    }
+  ],
+  "scope": "Synthetic local tokens. No external network, strategy, yield or real-money deployment."
+}

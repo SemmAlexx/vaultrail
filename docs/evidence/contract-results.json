@@ -1,0 +1,343 @@
+{
+  "recorded_date": "2026-12-11",
+  "toolchain": {
+    "foundry": "1.10.1",
+    "solc": "0.8.35"
+  },
+  "result_entries": 23,
+  "contract_predicates": 25,
+  "results": [
+    {
+      "suite": "test/Vault.t.sol:GovernanceTest",
+      "test": "testCancellationPreventsExecution()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 138953
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:GovernanceTest",
+      "test": "testCompletedOperationCannotReplay()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 152119
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:GovernanceTest",
+      "test": "testNoDirectAdminBypass()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 51824
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:GovernanceTest",
+      "test": "testTimelockRejectsEarlyAndAllowsReadyExecution()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 154990
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:TokenBehaviorTest",
+      "test": "testFeeOnTransferDepositIsAtomicRevert()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 2646485
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:TokenBehaviorTest",
+      "test": "testTransferCallbacksCannotReenterDepositOrWithdrawal()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 2947151
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultInvariantTest",
+      "test": "invariant_AssetConservation()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Invariant": {
+          "runs": 128,
+          "calls": 8192,
+          "reverts": 0,
+          "workers": 1,
+          "metrics": {
+            "test/Vault.t.sol:VaultHandler.enter": {
+              "calls": 2782,
+              "reverts": 0,
+              "discards": 0
+            },
+            "test/Vault.t.sol:VaultHandler.donate": {
+              "calls": 2660,
+              "reverts": 0,
+              "discards": 0
+            },
+            "test/Vault.t.sol:VaultHandler.exit": {
+              "calls": 2750,
+              "reverts": 0,
+              "discards": 0
+            }
+          },
+          "failed_corpus_replays": 0,
+          "optimization_best_value": null
+        }
+      },
+      "invariants": [
+        {
+          "name": "invariant_AssetConservation",
+          "status": "Success"
+        },
+        {
+          "name": "invariant_RedeemableClaimsDoNotExceedAssets",
+          "status": "Success"
+        },
+        {
+          "name": "invariant_ShareConservation",
+          "status": "Success"
+        }
+      ]
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testCapAppliesToDepositAndMint()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 245578
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testDepositAndRedeemConserveMockAssets()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 221255
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testDonationAboveCapDoesNotUnderflow()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 200401
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testDonationChangesPriceWithoutMintingShares()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 195154
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testFuzzDepositRedeemRoundTrip(uint96)",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Fuzz": {
+          "first_case": {
+            "gas": 209752,
+            "stipend": 21336
+          },
+          "runs": 512,
+          "mean_gas": 188383,
+          "median_gas": 188378,
+          "failed_corpus_replays": 0
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testFuzzMaxMintRespectsRemainingCapacity(uint96)",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Fuzz": {
+          "first_case": {
+            "gas": 277144,
+            "stipend": 21336
+          },
+          "runs": 512,
+          "mean_gas": 255789,
+          "median_gas": 255784,
+          "failed_corpus_replays": 0
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testFuzzPreviewWithdrawRoundsUp(uint96,uint64)",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Fuzz": {
+          "first_case": {
+            "gas": 211499,
+            "stipend": 21560
+          },
+          "runs": 512,
+          "mean_gas": 189276,
+          "median_gas": 189927,
+          "failed_corpus_replays": 0
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testGuardianCannotResumeOrChangeCap()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 133924
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testManagerMayLowerCapBelowAssetsWithoutBlockingExit()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 246261
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testMintPreviewAndDecimals()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 153513
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testPauseBlocksEntryButNotWithdrawal()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 280114
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testReceiverApprovalBlocksNewDepositAndMint()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 81934
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testRemovedReceiverCanStillExit()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 222057
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testSmallDepositAfterDonationIsNotRoundedToZeroInThisFixture()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 252771
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testUnauthorizedCannotPauseOrChangeApproval()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 57706
+        }
+      },
+      "invariants": []
+    },
+    {
+      "suite": "test/Vault.t.sol:VaultTest",
+      "test": "testWithdrawRequiresOwnerOrShareAllowance()",
+      "status": "Success",
+      "reason": null,
+      "kind": {
+        "Unit": {
+          "gas": 286018
+        }
+      },
+      "invariants": []
+    }
+  ]
+}

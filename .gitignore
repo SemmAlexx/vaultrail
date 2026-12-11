@@ -1,0 +1,16 @@
+.artifacts/
+node_modules/
+out/
+cache/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+.env*
+*.key
+*.pem
+*.log
+.DS_Store

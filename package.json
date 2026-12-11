@@ -1,0 +1,36 @@
+{
+  "name": "vaultrail-laboratory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "test:e2e": "playwright test",
+    "start": "node server/index.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "viem": "2.58.13",
+    "@openzeppelin/contracts": "5.6.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": ">=26",
+    "npm": ">=11"
+  },
+  "license": "MIT",
+  "description": "ERC-4626 local EVM contract evidence laboratory",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SemmAlexx/vaultrail.git"
+  }
+}
