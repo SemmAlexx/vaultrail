@@ -1,42 +1,27 @@
 {
-  "release": "1.0.0",
+  "release": "1.2.0",
   "checked": "2026-12-11",
-  "platform": "macOS Apple Silicon",
-  "scope": "Original complete local workflow; public site is a recorded product walkthrough, not a hosted backend.",
-  "lockedInstallAndProductionBuild": true,
-  "prerequisiteCheck": true,
-  "checks": [
-    {
-      "check": "contracts",
-      "exitCode": 0,
-      "summary": [
-        "Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.95ms (487.38\u00b5s CPU time)",
-        "Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 2.02ms (1.80ms CPU time)",
-        "Suite result: ok. 16 passed; 0 failed; 0 skipped; finished in 11.35ms (27.65ms CPU time)",
-        "Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 414.13ms (411.43ms CPU time)"
-      ]
-    },
-    {
-      "check": "browser",
-      "exitCode": 0,
-      "summary": [
-        "17 passed (4.1s)"
-      ]
-    },
-    {
-      "check": "npm-audit",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "showcase-build",
-      "exitCode": 0,
-      "summary": []
-    }
-  ],
-  "thirdPartyDependencyLocksUnchanged": [
-    "package-lock.json"
-  ],
-  "originalSyntheticPublicExamples": true,
-  "modelEvaluationRetained": null
+  "product": "Exit Window",
+  "previousName": "VaultRail",
+  "repositorySlug": "exit-window",
+  "concept": "Local vault terminal: actual mock assets, mined receipts, paused exits and delayed cap changes",
+  "implementationCommit": "84fbb6b56d8b6a19d983ebcc0f9038a33c4922e1",
+  "implementationCiRun": "https://github.com/SemmAlexx/vaultrail/actions/runs/48809580950",
+  "ciConclusion": "success",
+  "domainOrContractChecksPassed": 25,
+  "browserScenariosPassed": 17,
+  "additionalNativeIntegrationChecksPassed": 0,
+  "nativeProductionBuildPassed": true,
+  "nativeInAppBrowserFlowsPassed": true,
+  "designQa": "passed",
+  "pairedVisualEvidence": "../design-qa.md",
+  "dependencyChangesComparedWithPreviousMain": [],
+  "privateStateExcluded": true,
+  "originalSyntheticExamples": true,
+  "publicCaptures": "Current 1.2 application; real retained state",
+  "video": "Historical 1.0 recording, explicitly labelled with previous interface/name",
+  "previousReleaseRecord": "evidence/release-1.0.0-verification.json",
+  "scope": "Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.",
+  "finalPublicationGate": "Exact final source CI, source/history secret scan, license/privacy/large-file review, source/archive equality, release download hashes and every live public file are required before completion.",
+  "contractChecksDetail": "22 unit/fuzz checks plus 3 invariant predicates in one 128-run/8192-call campaign; synthetic Anvil chain only"
 }

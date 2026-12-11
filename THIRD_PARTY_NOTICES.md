@@ -31,3 +31,7 @@ Upstream repositories: [OpenZeppelin](https://github.com/OpenZeppelin/openzeppel
 
 Screenshots depict the actual local application and synthetic data. No paid fonts,
 stock photos, customer assets or third-party illustrations are used.
+
+## Current 1.2 presentation
+
+Current product screenshots are actual captures of original synthetic local workflows. Generated images under docs/design are labelled visual targets and are not product screenshots or browser evidence. System fonts are not redistributed. Locked dependency versions remain unchanged relative to the previous main release. Original dependency licenses and notices remain applicable.

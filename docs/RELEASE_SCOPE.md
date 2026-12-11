@@ -26,3 +26,9 @@ The verification record documents 22 unit/fuzz tests, three stateful invariant p
 Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.
 
 Original self-initiated portfolio work developed with AI assistance. All public example data is synthetic; customer contracts, revenue and external deployment are not fabricated.
+
+## Current 1.2 release
+
+**Exit Window 1.2.0** uses a distinct working interface: Local vault terminal: actual mock assets, mined receipts, paused exits and delayed cap changes. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/exit-window/actions/runs/48809580950) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+25 domain/contract checks and 17 browser scenarios passed on the implementation commit. Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.

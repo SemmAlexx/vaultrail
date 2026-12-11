@@ -1,5 +1,10 @@
 # Exit Window
 
+**Current release: [Exit Window 1.2.0](https://github.com/SemmAlexx/exit-window/releases/tag/v1.2.0).** Local vault terminal: actual mock assets, mined receipts, paused exits and delayed cap changes. [Current product captures](https://semmalexx.github.io/exit-window/) · [Design checks](design-qa.md) · [Name and compatibility](docs/NAME_CHANGE.md).
+
+The full application runs locally. Public pages contain actual captures and a clearly labelled historical 1.0 recording. Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.
+
+
 **Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/exit-window/) · [Download release](https://github.com/SemmAlexx/exit-window/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.

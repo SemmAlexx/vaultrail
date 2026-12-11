@@ -1,0 +1,42 @@
+{
+  "release": "1.0.0",
+  "checked": "2026-12-11",
+  "platform": "macOS Apple Silicon",
+  "scope": "Original complete local workflow; public site is a recorded product walkthrough, not a hosted backend.",
+  "lockedInstallAndProductionBuild": true,
+  "prerequisiteCheck": true,
+  "checks": [
+    {
+      "check": "contracts",
+      "exitCode": 0,
+      "summary": [
+        "Suite result: ok. 4 passed; 0 failed; 0 skipped; finished in 1.95ms (487.38\u00b5s CPU time)",
+        "Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 2.02ms (1.80ms CPU time)",
+        "Suite result: ok. 16 passed; 0 failed; 0 skipped; finished in 11.35ms (27.65ms CPU time)",
+        "Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 414.13ms (411.43ms CPU time)"
+      ]
+    },
+    {
+      "check": "browser",
+      "exitCode": 0,
+      "summary": [
+        "17 passed (4.1s)"
+      ]
+    },
+    {
+      "check": "npm-audit",
+      "exitCode": 0,
+      "summary": []
+    },
+    {
+      "check": "showcase-build",
+      "exitCode": 0,
+      "summary": []
+    }
+  ],
+  "thirdPartyDependencyLocksUnchanged": [
+    "package-lock.json"
+  ],
+  "originalSyntheticPublicExamples": true,
+  "modelEvaluationRetained": null
+}
