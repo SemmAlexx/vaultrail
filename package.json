@@ -1,6 +1,6 @@
 {
-  "name": "vaultrail-laboratory",
-  "version": "1.0.0",
+  "name": "exit-window",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -33,6 +33,6 @@
   "description": "ERC-4626 local EVM contract evidence laboratory",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SemmAlexx/vaultrail.git"
+    "url": "https://github.com/SemmAlexx/exit-window.git"
   }
 }

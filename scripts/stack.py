@@ -68,7 +68,7 @@ try:
                     raise RuntimeError("Local Anvil did not start.")
                 time.sleep(0.1)
     print(
-        "VaultRail starting at http://127.0.0.1:8799; isolated mock-token chain.",
+        "Exit Window starting at http://127.0.0.1:8799; isolated mock-token chain.",
         flush=True,
     )
     children[-1].wait()

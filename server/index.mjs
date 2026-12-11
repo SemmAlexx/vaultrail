@@ -143,7 +143,7 @@ const server = createServer(async (req, res) => {
 });
 server.listen(port, "127.0.0.1", () =>
   process.stdout.write(
-    "VaultRail ready on " + origin + " (isolated mock-token chain).\n",
+    "Exit Window ready on " + origin + " (isolated mock-token chain).\n",
   ),
 );
 const close = () => server.close(() => process.exit(0));

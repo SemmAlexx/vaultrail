@@ -1,6 +1,6 @@
 {
   "slug": "vaultrail",
-  "name": "VaultRail",
+  "name": "Exit Window",
   "tagline": "Inspect every state transition.",
   "summary": "An isolated local ERC-4626 contract laboratory with actual mined receipts, access controls, timelock operations and inspectable transaction evidence.",
   "stack": "Solidity \u00b7 OpenZeppelin \u00b7 Foundry \u00b7 React \u00b7 Node.js",
@@ -46,5 +46,7 @@
   "boundary": "Synthetic assets on local chain 31337 only. No real funds, yield strategy, public-chain deployment, remote wallet or independent contract audit. Each stack start creates a fresh chain; transaction hashes do not resolve on public explorers.",
   "state": "The chain is intentionally ephemeral. Download JSON evidence before stopping if you want to retain the observations. Never supply a real wallet seed or public-chain endpoint.",
   "access": "The laboratory controls only its isolated mock-token chain. It must remain on loopback.",
-  "version": "1.0.0"
+  "version": "1.2.0",
+  "previousName": "VaultRail",
+  "repositorySlug": "exit-window"
 }

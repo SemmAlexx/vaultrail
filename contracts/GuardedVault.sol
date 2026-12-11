@@ -21,7 +21,7 @@ contract GuardedVault is ERC4626, AccessControl, Pausable, ReentrancyGuard {
     event ReceiverApprovalChanged(address indexed receiver, bool approved);
 
     constructor(IERC20 underlying, address manager, address guardian, uint256 cap, address[] memory receivers)
-        ERC20("VaultRail Mock Dollar Shares", "vrMUSD")
+        ERC20("Exit Window Mock Dollar Shares", "vrMUSD")
         ERC4626(underlying)
     {
         if (address(underlying) == address(0) || manager == address(0) || guardian == address(0)) {

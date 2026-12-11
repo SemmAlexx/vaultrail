@@ -1,4 +1,4 @@
-name: Verify laboratory
+name: Verify Exit Window
 on: [push, pull_request]
 permissions:
   contents: read

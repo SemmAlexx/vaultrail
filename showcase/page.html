@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="{{SUMMARY}}" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Exit Window · Local contract field notes</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="#top" class="wordmark">Exit Window</a
+      ><span class="environment">LOCAL CHAIN 31337 / MOCK ASSETS</span>
+      <nav aria-label="Page">
+        <a href="#experiment">The experiment</a><a href="#evidence">Evidence</a
+        ><a href="#run">Run the lab</a><a href="{{REPO}}">Source</a>
+      </nav>
+    </header>
+    <main id="top">
+      <section class="title-page">
+        <p class="issue">CONTRACT FIELD NOTES / {{VERSION}}</p>
+        <h1>Pause the entry.<br />Preserve the exit.</h1>
+        <p>
+          An ERC-4626 laboratory where deposits, withdrawal, access controls and
+          delayed governance produce inspectable local transactions.
+        </p>
+        <p class="stack">{{STACK}}</p>
+        <div class="title-actions">
+          <a class="button" href="{{RELEASE}}">Download the laboratory</a
+          ><a href="{{REPO}}/blob/main/docs/VERIFICATION.md"
+            >Read verification evidence</a
+          >
+        </div>
+        <aside class="boundary">
+          <b>Isolated Anvil. Synthetic tokens.</b> No real funds, yield
+          strategy, public-chain deployment or independent contract audit. The
+          local transactions have no monetary value.
+        </aside>
+      </section>
+      <figure class="terminal">
+        <img
+          src="{{SCREEN_0}}"
+          alt="Actual Exit Window local laboratory showing synthetic positions, deposit and withdrawal controls and mined receipts"
+          width="1487"
+        />
+        <figcaption>
+          Observation 01 / Actual local contract positions. Captures contain
+          synthetic accounts and test-chain hashes.
+        </figcaption>
+      </figure>
+      <section class="experiment" id="experiment">
+        <div class="margin-note">EXPERIMENT 02<br />GUARDIAN PAUSE</div>
+        <div>
+          <h2>A pause on deposits.<br />A successful withdrawal.</h2>
+          <p>
+            The native application deposited 25 mock assets, paused entry and
+            withdrew 25 while the pause remained active. A further deposit was
+            refused by the contract. The receipt list records successful mined
+            transactions; failed preflight calls are shown as refusals.
+          </p>
+          <figure>
+            <img
+              src="{{SCREEN_1}}"
+              alt="Actual withdrawal receipt while deposits remain paused"
+              loading="lazy"
+            />
+            <figcaption>
+              Actual laboratory state / deposits paused, exit retained
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="governance" id="evidence">
+        <div class="margin-note">EXPERIMENT 03<br />TIMELOCK</div>
+        <div>
+          <h2>A scheduled change.<br />A contract-enforced delay.</h2>
+          <p>
+            The proposer schedules a cap change through OpenZeppelin
+            TimelockController. Early execution is refused. The explicit local
+            clock control advances this isolated test chain; the ready operation
+            can then execute.
+          </p>
+          <div class="evidence-pair">
+            <figure>
+              <img
+                src="{{SCREEN_2}}"
+                alt="Actual scheduled timelock operation ready after the local test clock was advanced"
+                loading="lazy"
+              />
+              <figcaption>Ready operation / local 60-second delay</figcaption>
+            </figure>
+            <figure>
+              <img
+                src="{{SCREEN_3}}"
+                alt="Actual mined receipts including the executed cap change and withdrawal during pause"
+                loading="lazy"
+              />
+              <figcaption>Mined transactions / full local hashes</figcaption>
+            </figure>
+          </div>
+          <details>
+            <summary>Inspect the mobile laboratory</summary>
+            <img
+              class="phone"
+              src="{{SCREEN_4}}"
+              alt="Actual Exit Window application at 390 CSS pixels"
+              loading="lazy"
+            />
+          </details>
+        </div>
+      </section>
+      <section class="run" id="run">
+        <div class="margin-note">REPRODUCE<br />THE OBSERVATIONS</div>
+        <div>
+          <h2>Run the original contracts.</h2>
+          <p>
+            Node.js 26.7+, npm 11+ and Python 3.13. The installer prepares
+            pinned Foundry and Solidity tools inside the project. Starting the
+            stack creates a fresh, owned local Anvil chain.
+          </p>
+          <pre><code id="install-command">node scripts/product.mjs check
+node scripts/product.mjs install
+node scripts/product.mjs start</code></pre>
+          <button id="copy-command" type="button">Copy commands</button>
+          <p id="copy-status" role="status"></p>
+          <p>
+            Open <code>{{LOCAL_URL}}</code>. This public page contains real
+            captures; the application and chain run locally. Export evidence
+            before stopping if you want to retain the observations.
+          </p>
+          <a href="{{REPO}}/blob/main/docs/USER_GUIDE.md">Full user guide</a>
+        </div>
+      </section>
+      <details class="archive">
+        <summary>
+          Historical VaultRail 1.0 workflow recording · previous name and
+          interface
+        </summary>
+        <p>
+          The original working contract flow is recorded here. Current
+          {{VERSION}} captures appear above.
+        </p>
+        <video
+          controls
+          preload="none"
+          aria-label="Historical VaultRail 1.0 laboratory recording"
+        >
+          <source src="{{VIDEO}}" type="video/webm" />
+        </video>
+      </details>
+      <section class="scope">
+        <h2>What this release establishes.</h2>
+        <p>{{BOUNDARY}}</p>
+        <p>
+          Original self-initiated portfolio product developed with AI
+          assistance. Examples are synthetic. No client work, investment
+          returns, customer usage, certification or independent security audit
+          is claimed.
+        </p>
+        <a href="{{REPO}}/blob/main/docs/RELEASE_SCOPE.md"
+          >Exact release scope</a
+        >
+      </section>
+      <footer>
+        <span>Exit Window / {{VERSION}}</span
+        ><a href="{{REPO}}/blob/main/LICENSE">MIT source</a
+        ><a href="{{REPO}}/blob/main/THIRD_PARTY_NOTICES.md"
+          >Open-source notices</a
+        ><a href="{{REPO}}/actions">Automated verification</a
+        ><a href="{{REPO}}/blob/main/docs/NAME_CHANGE.md"
+          >Previously VaultRail</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>

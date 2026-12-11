@@ -1,4 +1,4 @@
-# VaultRail 1.0 — released scope
+# Exit Window 1.0 — released scope
 
 ## Delivered product
 

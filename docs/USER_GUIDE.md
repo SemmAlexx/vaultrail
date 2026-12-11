@@ -1,4 +1,4 @@
-# VaultRail 1.0 — user guide
+# Exit Window 1.0 — user guide
 
 An isolated local ERC-4626 contract laboratory with actual mined receipts, access controls, timelock operations and inspectable transaction evidence.
 

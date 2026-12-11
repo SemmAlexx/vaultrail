@@ -13,7 +13,7 @@ import {
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 const local = defineChain({
   id: 31337,
-  name: "VaultRail isolated Anvil",
+  name: "Exit Window isolated Anvil",
   nativeCurrency: { name: "Test Ether", symbol: "TEST", decimals: 18 },
   rpcUrls: { default: { http: ["http://127.0.0.1:8999"] } },
 });
